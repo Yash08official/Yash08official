@@ -215,7 +215,11 @@ I maintain structured archives of coding practice so that solutions, problem met
 ## GitHub activity
 
 <div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yash08official&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity"/>
+  <a href="https://github.com/Yash08official?tab=overview">
+    <img width="96%" src="https://ghchart.rshah.org/0891b2/Yash08official" alt="Yash Wasankar's GitHub contribution graph"/>
+  </a>
+  <br/>
+  <sub>Contribution activity is provided by GitHub's public contribution data. If the chart does not load, <a href="https://github.com/Yash08official?tab=overview">view the activity directly on GitHub</a>.</sub>
 </div>
 
 ---
