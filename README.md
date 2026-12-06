@@ -196,7 +196,11 @@ I maintain structured archives of coding practice so that solutions, problem met
 
 </div>
 
-**Also used in projects:** ASP.NET Core Web API, Entity Framework Core, SQL Server, MongoDB Atlas, MongoDB Compass, Web3.js, Salesforce.\n\n---\n\n## GitHub activity
+**Also used in projects:** ASP.NET Core Web API, Entity Framework Core, SQL Server, MongoDB Atlas, MongoDB Compass, Web3.js, Salesforce.
+
+---
+
+## GitHub activity
 
 <div align="center">
 
@@ -217,7 +221,11 @@ I maintain structured archives of coding practice so that solutions, problem met
 
 <sub>The statistics and language cards are generated in this repository by GitHub Actions each day from public repository data. The profile summary is provided by a separate service.</sub>
 
----\n\n---\n\n## Contribution animation
+---
+
+---
+
+## Contribution animation
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash08official/Yash08official/output/github-contribution-grid-snake-dark.svg"/>
@@ -227,7 +235,11 @@ I maintain structured archives of coding practice so that solutions, problem met
 
 <sub>This animation is generated automatically each day by GitHub Actions. The first image becomes available after the workflow completes successfully.</sub>
 
----\n\n---\n\n## Let's connect
+---
+
+---
+
+## Let's connect
 
 I’m interested in full-stack and backend engineering opportunities, thoughtful collaboration, and building software that solves practical problems.
 
