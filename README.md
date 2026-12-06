@@ -217,10 +217,10 @@ I maintain structured archives of coding practice so that solutions, problem met
 <div align="center">
 
   <a href="https://github.com/Yash08official">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Yash08official&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="Yash's GitHub statistics"/>
+    <img height="190" src="https://raw.githubusercontent.com/Yash08official/Yash08official/main/assets/github-stats.svg" alt="Yash's GitHub statistics"/>
   </a>
   <a href="https://github.com/Yash08official?tab=repositories">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash08official&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Most used programming languages"/>
+    <img height="190" src="https://raw.githubusercontent.com/Yash08official/Yash08official/main/assets/top-languages.svg" alt="Most used programming languages"/>
   </a>
 
   <br/>
@@ -231,7 +231,7 @@ I maintain structured archives of coding practice so that solutions, problem met
 
 </div>
 
-<sub>Live profile statistics and language breakdown. These cards are generated from publicly available GitHub data; private repository activity may not be included.</sub>
+<sub>These two cards are generated and stored in this repository by GitHub Actions once a day. They use public repository data; private repository activity is not included. The profile summary card below remains provided by its separate service.</sub>
 
 ---
 
