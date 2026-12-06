@@ -196,31 +196,15 @@ I maintain structured archives of coding practice so that solutions, problem met
 
 </div>
 
-**Also used in projects:** ASP.NET Core Web API, Entity Framework Core, SQL Server, MongoDB Atlas, MongoDB Compass, Web3.js, Salesforce.
-
----
-
-## Contribution animation
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash08official/Yash08official/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yash08official/Yash08official/output/github-contribution-grid-snake.svg"/>
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Yash08official/Yash08official/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-<sub>This animation is generated automatically each day by GitHub Actions. The first image becomes available after the workflow completes successfully.</sub>
-
----
-
-## GitHub activity
+**Also used in projects:** ASP.NET Core Web API, Entity Framework Core, SQL Server, MongoDB Atlas, MongoDB Compass, Web3.js, Salesforce.\n\n---\n\n## GitHub activity
 
 <div align="center">
 
   <a href="https://github.com/Yash08official">
-    <img height="190" src="https://raw.githubusercontent.com/Yash08official/Yash08official/main/assets/github-stats.svg" alt="Yash's GitHub statistics"/>
+    <img width="49%" src="./assets/github-stats.svg" alt="Yash's GitHub statistics"/>
   </a>
   <a href="https://github.com/Yash08official?tab=repositories">
-    <img height="190" src="https://raw.githubusercontent.com/Yash08official/Yash08official/main/assets/top-languages.svg" alt="Most used programming languages"/>
+    <img width="49%" src="./assets/top-languages.svg" alt="Most used programming languages"/>
   </a>
 
   <br/>
@@ -231,11 +215,19 @@ I maintain structured archives of coding practice so that solutions, problem met
 
 </div>
 
-<sub>These two cards are generated and stored in this repository by GitHub Actions once a day. They use public repository data; private repository activity is not included. The profile summary card below remains provided by its separate service.</sub>
+<sub>The statistics and language cards are generated in this repository by GitHub Actions each day from public repository data. The profile summary is provided by a separate service.</sub>
 
----
+---\n\n---\n\n## Contribution animation
 
-## Let's connect
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash08official/Yash08official/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yash08official/Yash08official/output/github-contribution-grid-snake.svg"/>
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Yash08official/Yash08official/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+<sub>This animation is generated automatically each day by GitHub Actions. The first image becomes available after the workflow completes successfully.</sub>
+
+---\n\n---\n\n## Let's connect
 
 I’m interested in full-stack and backend engineering opportunities, thoughtful collaboration, and building software that solves practical problems.
 
