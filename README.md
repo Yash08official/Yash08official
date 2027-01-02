@@ -1,6 +1,6 @@
 <!--
-  YASH WASANKAR | GitHub Profile README
-  Keep project claims, metrics, and learning status evidence-based.
+  Yash Wasankar | GitHub Profile README
+  Portfolio overview. Repository counts and skill descriptions are kept evidence-based.
 -->
 
 <div align="center">
@@ -8,7 +8,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0b1220,45:123b6d,100:0891b2&text=YASH%20WASANKAR&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20REACT%20%7C%20C%23%20%7C%20.NET&descAlignY=61&descSize=16&animation=fadeIn" alt="Yash Wasankar — Full-Stack Developer"/>
 
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=Building+useful+products+across+the+full+stack;React.js+%7C+C%23+%7C+ASP.NET+Core+%7C+SQL+Server;APIs%2C+authentication%2C+data+and+clean+interfaces" alt="Developer focus"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+useful+full-stack+applications;React.js+%7C+C%23+%7C+ASP.NET+Core+%7C+SQL+Server;REST+APIs%2C+authentication%2C+data+and+clean+interfaces" alt="Developer focus"/>
   </a>
 
   <p>
@@ -21,160 +21,142 @@
 
 ---
 
-## About
+## About me
 
-I’m a Computer Science Engineer and Full-Stack Developer who enjoys building software from the user interface down to the API and database.
+I’m a Computer Science Engineering graduate and Full-Stack Developer who enjoys building applications from the user interface through the API and database.
 
-My hands-on development experience spans **React, JavaScript, Node.js, Express, MongoDB, Java, and blockchain applications**. My current engineering direction is **React.js on the frontend and C# / ASP.NET Core on the backend**, with a strong focus on API development, authentication, data access, and maintainable application design.
+My background includes hands-on frontend and full-stack development with **React, JavaScript, Node.js, Express, MongoDB, and Java**. My current focus is **C# and ASP.NET Core backend development**, combined with React.js, SQL Server, Entity Framework Core, and secure REST API design.
 
-I like understanding the complete request lifecycle: how a client sends data, how an API validates and processes it, how persistence works, and how security and error handling fit together.
+I like understanding the complete request lifecycle: how a client sends data, how an API validates and processes it, how persistence works, and how security, error handling, and performance fit together.
 
-- **Primary direction:** Full-Stack / Backend Development
+- **Primary direction:** Full-Stack Developer / .NET Backend Developer
 - **Frontend:** React.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS
 - **Backend:** C#, .NET, ASP.NET Core Web API, Node.js, Express.js
-- **Data:** SQL Server, Entity Framework Core, MongoDB, MySQL
-- **Engineering practice:** REST APIs, JWT authentication, refresh tokens, claims, role-based authorization, Postman testing
+- **Databases:** SQL Server, Entity Framework Core, MongoDB, MySQL
+- **API & security practice:** REST APIs, JWT access/refresh tokens, claims, roles, authorization, Postman
 - **Education:** B.E. Computer Science & Engineering — Sipna College of Engineering & Technology (2024)
-- **Contact:** [yashwasankar008@gmail.com](mailto:yashwasankar008@gmail.com)
+- **Email:** [yashwasankar008@gmail.com](mailto:yashwasankar008@gmail.com)
 
 > I learn by implementing, testing, debugging, and documenting—not by collecting technology names.
 
 ---
 
-## Current engineering focus
+## Current technical focus
 
-| Area | Focus |
+| Area | Topics |
 |---|---|
-| **.NET backend** | C#, ASP.NET Core Web API, dependency injection, middleware, Entity Framework Core |
-| **API security** | JWT access and refresh tokens, claims, roles, authentication and authorization |
-| **Data layer** | SQL Server, relational modelling, queries, EF Core |
-| **Frontend integration** | React, JavaScript / TypeScript, REST API integration |
-| **Current learning** | Middleware and advanced backend topics including caching, Redis, background services, file handling, pagination, performance, rate limiting, and CORS |
+| **C# & .NET** | C# fundamentals, OOP, LINQ, delegates, events, async/await |
+| **ASP.NET Core** | Web API, dependency injection, middleware, routing, REST conventions |
+| **Data access** | Entity Framework Core, migrations, SQL Server, relational queries |
+| **API security** | JWT, access and refresh tokens, claims, roles, authentication and authorization |
+| **Frontend integration** | React, JavaScript, Axios, API integration, state and component design |
+| **Advanced backend learning** | Caching, cache invalidation, pagination, filtering, logging, exception handling, rate limiting and performance |
 
-### Practical .NET work
+### Practical backend work
 
-Completed a hands-on JWT authentication API using **ASP.NET Core, SQL Server, and Entity Framework Core**. The implementation covered login, access-token and refresh-token generation, claims, role-based authorization, protected endpoints, and Postman verification—including unauthorized and forbidden responses.
+I have implemented and tested ASP.NET Core Web API projects using SQL Server and Entity Framework Core, including:
 
-I’m continuing to deepen the backend engineering topics rather than presenting every topic in my current learning phase as already mastered.
+- JWT login and access-token generation.
+- Refresh-token persistence and token validation.
+- Claims-based identity and role-based authorization.
+- Protected endpoints and Postman testing of successful, unauthorized, and forbidden responses.
+- Multi-layer backend organization and dependency injection.
+
+I’m continuing to build depth in advanced backend engineering and do not present topics still under practice as production experience.
 
 ---
 
 ## Featured projects
 
-These projects are selected to show different parts of my development experience: full-stack application structure, backend security, content management, and collaborative product work.
+### 1. SimpleTaskManager — React + ASP.NET Core Web API
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧩 Developer Portfolio & Admin CMS</h3>
-      <p><strong>React 19 · Vite · Tailwind CSS · Express 5 · MongoDB</strong></p>
-      <p>A full-stack portfolio platform with a protected admin dashboard. Portfolio content and projects can be managed through the dashboard rather than editing frontend code.</p>
-      <ul>
-        <li>Project and portfolio-content CRUD</li>
-        <li>JWT session cookie, CSRF protection, and password hashing</li>
-        <li>Server-side validation, centralized errors, and rate limiting</li>
-        <li>Validated uploads and an admin contact-message inbox</li>
-      </ul>
-      <p><em>Built and tested locally; not publicly deployed yet.</em></p>
-      <a href="https://github.com/Yash08official/my-portfolio">Explore repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛠️ MERN Portfolio CMS</h3>
-      <p><strong>React · Vite · Node.js · Express · MongoDB</strong></p>
-      <p>A portfolio and content-management application built for a creator, with public content served from a backend API and an administrator-only dashboard.</p>
-      <ul>
-        <li>Protected admin sign-in and session handling</li>
-        <li>Structured content editing for projects, skills, and experience</li>
-        <li>MongoDB-backed content APIs</li>
-        <li>Media upload support using MongoDB GridFS</li>
-      </ul>
-      <a href="https://github.com/Yash08official/aarohi-portfolio">Explore repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 Career Sync</h3>
-      <p><strong>MERN Stack · Team Project</strong></p>
-      <p>An integrated training and placement platform developed as a five-member final-year project, focused on career development and training/placement workflows.</p>
-      <ul>
-        <li>Collaborative full-stack project work</li>
-        <li>Final-year engineering project</li>
-        <li>Project publication in IJRASET (2024)</li>
-      </ul>
-      <a href="https://github.com/Yash08official/Career-Sync-Integrated-Training-and-Placement-Platform">Explore repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔐 ASP.NET Core JWT API <sub>(Private Practice)</sub></h3>
-      <p><strong>C# · ASP.NET Core Web API · EF Core · SQL Server</strong></p>
-      <p>A hands-on backend practice project focused on implementing and testing authentication and authorization flows.</p>
-      <ul>
-        <li>Login endpoint and access-token generation</li>
-        <li>Refresh-token generation and persistence</li>
-        <li>Claims-based identity and role-based authorization</li>
-        <li>Protected endpoints and Postman tests for 401 / 403 responses</li>
-      </ul>
-      <p><em>Private learning project — source code is intentionally not published in this public profile.</em></p>
-    </td>
-  </tr>
-</table>
+**Frontend:** React, Vite, Axios  
+**Backend:** ASP.NET Core Web API, EF Core, SQL Server
 
-### More projects & experiments
+A full-stack task management practice application with a React frontend connected to a .NET Web API.
 
-- [Weather App](https://github.com/Yash08official/weather-app) — JavaScript weather application using a public weather API.
-- [Task Manager](https://github.com/Yash08official/task-manager) — responsive task list with browser storage.
-- [Event Management System](https://github.com/Yash08official/event-management-system) — event-management web application.
-- [Online Bookstore](https://github.com/Yash08official/online-bookstore) — book-focused web application.
-- [Vk Browser Voice Assistant](https://github.com/Yash08official/Vk-ai-assistant) — HTML, CSS, and JavaScript voice-interaction experiment.
+- Create and retrieve tasks through API endpoints.
+- Update and delete tasks from the frontend.
+- Display total, pending, and completed task statistics.
+- Filter tasks by status.
+- Connect the frontend and backend through Axios and CORS.
+
+### 2. Student Management — Four-Tier Architecture
+
+**Technologies:** C#, ASP.NET Core Web API, SQL Server, Entity Framework Core
+
+A layered backend practice project organized into separate Common, DAL, BLL, and API projects.
+
+- Entity and database-context organization.
+- Entity Framework Core migrations.
+- Dependency injection between application layers.
+- Clear separation of data access, business logic, and API responsibilities.
+
+### 3. Career Sync — Integrated Training & Placement Platform
+
+**Technologies:** MERN Stack · Five-member final-year team project
+
+A collaborative final-year project focused on training and placement workflows. The project was published in IJRASET in 2024.
+
+[Explore Career Sync on GitHub](https://github.com/Yash08official/Career-Sync-Integrated-Training-and-Placement-Platform)
+
+### 4. Portfolio & MERN Applications
+
+I have also worked on portfolio and content-management applications involving React, Node.js, Express, MongoDB, protected admin functionality, content CRUD, and media handling.
+
+- [My Portfolio](https://github.com/Yash08official/my-portfolio)
+- [Aarohi Portfolio](https://github.com/Yash08official/aarohi-portfolio)
+
+### More projects
+
+- [Weather App](https://github.com/Yash08official/weather-app)
+- [Task Manager](https://github.com/Yash08official/task-manager)
+- [Event Management System](https://github.com/Yash08official/event-management-system)
+- [Online Bookstore](https://github.com/Yash08official/online-bookstore)
+- [Voice Assistant Experiment](https://github.com/Yash08official/Vk-ai-assistant)
 
 [Browse all public repositories →](https://github.com/Yash08official?tab=repositories)
 
 ---
 
-## Problem solving & engineering discipline
+## Problem solving & historical archives
 
-I maintain structured archives of coding practice so that solutions, problem metadata, and learning notes remain searchable and reviewable.
+I maintain dedicated repositories to keep coding practice organized, searchable, and useful for revision.
 
-<div align="center">
-
-  <a href="https://github.com/Yash08official/LeetCode-Historical-Solutions">
-    <img src="https://img.shields.io/badge/LeetCode-529%20unique%20problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="529 unique LeetCode problems"/>
-  </a>
-  <a href="https://github.com/Yash08official/GFG-Historical-Solutions">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-720%20catalogued%20problems-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="720 catalogued GeeksforGeeks problems"/>
-  </a>
-
-</div>
-
-| Repository | Verified archive details |
+| Archive | What it contains |
 |---|---|
-| [LeetCode Historical Solutions](https://github.com/Yash08official/LeetCode-Historical-Solutions) | **529 unique problem IDs** represented by **848 archived solution files** across seven languages |
-| [GFG Historical Solutions](https://github.com/Yash08official/GFG-Historical-Solutions) | **720 catalogued problem records**; original code recovered for 186 problems, with metadata preserved for the full archive |
-| [SQL Solutions](https://github.com/Yash08official/My-SQL-Solutions) | SQL query practice and solutions |
-| [Data Structures & Algorithms](https://github.com/Yash08official/data-structures-algorithms) | Topic-based DSA study plan and practice roadmap |
-| [Java Course](https://github.com/Yash08official/Java-Course-Updated-2024-) | Java notes, examples, and learning exercises |
+| [LeetCode Historical Solutions](https://github.com/Yash08official/LeetCode-Historical-Solutions) | Numeric-range problem folders, solution files across seven languages, individual problem documentation, and a searchable index. |
+| [GeeksforGeeks Historical Solutions](https://github.com/Yash08official/GFG-Historical-Solutions) | Difficulty-wise solution folders, historical problem metadata, recovered source files, and archive documentation. |
+| [GFG 21 Days Challenge](https://github.com/Yash08official/GFG-21-days-Challenge) | GeeksforGeeks challenge practice and solutions. |
+| [My SQL Solutions](https://github.com/Yash08official/My-SQL-Solutions) | SQL query practice and examples. |
+| [Data Structures & Algorithms](https://github.com/Yash08official/data-structures-algorithms) | DSA learning notes and practice. |
 
-**Counting note:** the LeetCode archive contains 848 solution files, not 848 distinct problem IDs. The distinct-problem count documented in that repository is 529.
+**Archive-count note:** The LeetCode and GFG profile totals, historical metadata records, problem folders, and recovered solution files are different measures. See each archive’s README and INDEX for its current documented counts; I avoid presenting an unverified profile total as an archive total.
 
 ---
 
 ## Professional experience
 
-| Role | Organization / period | Work and technologies |
+| Role | Organization / period | Work |
 |---|---|---|
-| **Junior Software Developer — Blockchain** | Blocsys Technologies · Sep 2025 – Mar 2026 | Worked on blockchain-focused applications using TypeScript, Node.js, Web3.js, React, and Tailwind CSS |
-| **Java Full-Stack Intern** | Pune · Nov 2024 – Apr 2025 | Java full-stack development internship |
-| **Web Development Intern** | ICEICO Technologies · Dec 2022 – Mar 2023 | Web development internship |
-
-## Education & additional learning
-
-- **B.E. Computer Science & Engineering** — Sipna College of Engineering & Technology, 2024
-- **Google AI/ML Virtual Internship**
-- **Salesforce Admin Virtual Internship** — SmartBridge
-- **Salesforce Trailhead:** 200+ learning badges
+| **Junior Software Developer** | Blocsys Technologies · Sep 2025 – Mar 2026 | Frontend and blockchain-related development using TypeScript, Node.js, Web3.js, React, and Tailwind CSS. |
+| **Java Full-Stack Intern** | Pune · Nov 2024 – Apr 2025 | Java full-stack development internship. |
+| **Web Development Intern** | ICEICO Technologies · Dec 2022 – Mar 2023 | Web development internship. |
 
 ---
 
-## Technologies
+## Education & certifications
+
+- **B.E. Computer Science & Engineering** — Sipna College of Engineering & Technology (2020–2024).
+- Google AI/ML Virtual Internship.
+- Salesforce Admin Virtual Internship.
+- Microsoft Azure Fundamentals Challenge.
+- Web5 Fundamentals (Udemy).
+- Salesforce Trailhead learning: 200+ badges.
+
+---
+
+## Technology stack
 
 <div align="center">
 
@@ -186,17 +168,17 @@ I maintain structured archives of coding practice so that solutions, problem met
 
 <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" alt="React, HTML, CSS, Tailwind CSS, Vite"/>
 
-**Backend & data**
+**Backend & databases**
 
 <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,mongodb,mysql" alt=".NET, Node.js, Express, MongoDB, MySQL"/>
 
-**Developer tools**
+**Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Git, GitHub, Postman, Visual Studio Code"/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,visualstudio" alt="Git, GitHub, Postman, VS Code, Visual Studio"/>
 
 </div>
 
-**Also used in projects:** ASP.NET Core Web API, Entity Framework Core, SQL Server, MongoDB Atlas, MongoDB Compass, Web3.js, Salesforce.
+**Also used:** ASP.NET Core Web API, Entity Framework Core, SQL Server, MongoDB Atlas, MongoDB Compass, Web3.js, Salesforce.
 
 ---
 
@@ -219,13 +201,11 @@ I maintain structured archives of coding practice so that solutions, problem met
 
 </div>
 
-<sub>The statistics and language cards are generated in this repository by GitHub Actions each day from public repository data. The profile summary is provided by a separate service.</sub>
+<sub>The two local SVG cards are generated automatically from public GitHub data by this repository's scheduled workflow. Profile-summary details are supplied by an external service.</sub>
 
 ---
 
----
-
-## Contribution animation
+## Contribution activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash08official/Yash08official/output/github-contribution-grid-snake-dark.svg"/>
@@ -233,20 +213,18 @@ I maintain structured archives of coding practice so that solutions, problem met
   <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Yash08official/Yash08official/output/github-contribution-grid-snake.svg"/>
 </picture>
 
-<sub>This animation is generated automatically each day by GitHub Actions. The first image becomes available after the workflow completes successfully.</sub>
-
----
+<sub>Generated by the contribution-snake GitHub Actions workflow. The animation is available after the workflow completes successfully.</sub>
 
 ---
 
 ## Let's connect
 
-I’m interested in full-stack and backend engineering opportunities, thoughtful collaboration, and building software that solves practical problems.
+I’m interested in full-stack and backend engineering opportunities, practical software projects, and thoughtful collaboration.
 
 <div align="center">
 
   <a href="https://linkedin.com/in/yash-wasankar-842886219"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-  <a href="mailto:yashwasankar008@gmail.com"><img src="https://img.shields.io/badge/Email-yashwasankar008%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Yash"/></a>
+  <a href="mailto:yashwasankar008@gmail.com"><img src="https://img.shields.io/badge/Email-yashwasankar008%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Yash"/>
 
   <br/><br/>
 
